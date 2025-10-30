@@ -1,0 +1,1001 @@
+﻿id_asistencia,id_estudiante,carrera,semestre,asignatura,fecha,asistencia,genero,profesor
+1,1066,Ingeniería de Sistemas,3,Programación,2024-08-14,Presente,M,Ana Torres
+2,1002,Medicina,5,Estadística,2024-08-24,Ausente,M,Ana Torres
+3,1030,Psicología,8,Programación,2024-10-20,Presente,M,Carlos López
+4,1071,Derecho,1,Marketing,2024-08-06,Presente,F,Ana Torres
+5,1003,Derecho,7,Contabilidad,2024-10-29,Presente,F,María Gómez
+6,1020,Ingeniería de Sistemas,9,Biología,2024-09-07,Presente,M,Juan Pérez
+7,1085,Medicina,7,Estadística,2024-10-10,Presente,F,Carlos López
+8,1100,Psicología,2,Marketing,2024-08-05,Presente,F,Luis Ramírez
+9,1003,Psicología,2,Marketing,2024-09-25,Presente,F,Carlos López
+10,1021,Ingeniería de Sistemas,10,Derecho Civil,2024-09-28,Ausente,M,Juan Pérez
+11,1063,Ingeniería de Sistemas,5,Programación,2024-09-26,Presente,M,Sofía Herrera
+12,1043,Contaduría,4,Biología,2024-08-17,Presente,F,Carlos López
+13,1048,Psicología,3,Contabilidad,2024-10-02,Presente,F,Luis Ramírez
+14,1047,Contaduría,8,Biología,2024-08-27,Ausente,M,Luis Ramírez
+15,1018,Derecho,7,Estadística,2024-09-13,Presente,F,Luis Ramírez
+16,1055,Administración,6,Derecho Civil,2024-08-30,Presente,F,Carlos López
+17,1069,Psicología,1,Estadística,2024-09-25,Presente,F,Sofía Herrera
+18,1012,Ingeniería de Sistemas,7,Contabilidad,2024-08-20,Presente,F,Juan Pérez
+19,1048,Medicina,6,Marketing,2024-08-06,Presente,F,Juan Pérez
+20,1032,Derecho,4,Contabilidad,2024-10-17,Presente,M,María Gómez
+21,1044,Psicología,8,Biología,2024-10-05,Ausente,M,Carlos López
+22,1047,Derecho,8,Derecho Civil,2024-08-28,Presente,F,Juan Pérez
+23,1010,Administración,6,Derecho Civil,2024-08-26,Presente,M,Ana Torres
+24,1090,Contaduría,10,Marketing,2024-09-23,Presente,M,Luis Ramírez
+25,1031,Derecho,9,Matemáticas,2024-08-30,Ausente,F,Luis Ramírez
+26,1028,Administración,9,Derecho Civil,2024-09-23,Presente,M,Carlos López
+27,1058,Ingeniería de Sistemas,5,Programación,2024-10-02,Presente,M,Ana Torres
+28,1075,Ingeniería de Sistemas,3,Derecho Civil,2024-09-11,Presente,M,Sofía Herrera
+29,1083,Contaduría,3,Programación,2024-08-31,Presente,M,Juan Pérez
+30,1059,Derecho,1,Matemáticas,2024-08-20,Presente,M,Luis Ramírez
+31,1049,Medicina,5,Derecho Civil,2024-08-06,Presente,F,Carlos López
+32,1017,Administración,6,Marketing,2024-09-18,Presente,M,María Gómez
+33,1070,Contaduría,5,Biología,2024-10-21,Ausente,M,Ana Torres
+34,1094,Medicina,7,Biología,2024-09-02,Presente,M,Ana Torres
+35,1097,Psicología,5,Contabilidad,2024-09-04,Ausente,M,Ana Torres
+36,1089,Psicología,4,Contabilidad,2024-09-10,Ausente,M,Ana Torres
+37,1096,Ingeniería de Sistemas,8,Matemáticas,2024-10-03,Presente,F,Carlos López
+38,1019,Ingeniería de Sistemas,7,Estadística,2024-10-28,Presente,M,María Gómez
+39,1031,Administración,3,Programación,2024-08-13,Presente,F,Juan Pérez
+40,1044,Contaduría,5,Contabilidad,2024-08-21,Presente,F,Carlos López
+41,1087,Administración,8,Contabilidad,2024-10-04,Presente,F,Juan Pérez
+42,1095,Psicología,3,Biología,2024-08-17,Presente,F,Juan Pérez
+43,1049,Administración,7,Derecho Civil,2024-09-18,Presente,M,Ana Torres
+44,1058,Administración,10,Marketing,2024-08-24,Presente,M,Sofía Herrera
+45,1080,Contaduría,7,Estadística,2024-10-18,Ausente,F,María Gómez
+46,1019,Contaduría,8,Marketing,2024-08-25,Presente,M,Luis Ramírez
+47,1025,Psicología,3,Derecho Civil,2024-10-25,Presente,M,Sofía Herrera
+48,1020,Medicina,5,Biología,2024-08-08,Presente,F,Ana Torres
+49,1064,Administración,5,Matemáticas,2024-10-23,Presente,F,Luis Ramírez
+50,1092,Contaduría,3,Contabilidad,2024-09-13,Presente,M,María Gómez
+51,1000,Contaduría,10,Derecho Civil,2024-10-13,Presente,M,Carlos López
+52,1031,Administración,4,Matemáticas,2024-09-26,Presente,M,Juan Pérez
+53,1069,Contaduría,7,Estadística,2024-10-13,Presente,M,Luis Ramírez
+54,1056,Derecho,4,Derecho Civil,2024-08-21,Ausente,M,María Gómez
+55,1077,Ingeniería de Sistemas,2,Matemáticas,2024-09-28,Ausente,F,Sofía Herrera
+56,1014,Contaduría,2,Contabilidad,2024-09-24,Presente,F,María Gómez
+57,1022,Administración,3,Matemáticas,2024-09-07,Presente,F,Ana Torres
+58,1015,Ingeniería de Sistemas,10,Biología,2024-09-12,Presente,M,Juan Pérez
+59,1065,Medicina,8,Matemáticas,2024-09-08,Presente,F,Luis Ramírez
+60,1089,Administración,2,Matemáticas,2024-10-11,Presente,F,Ana Torres
+61,1076,Contaduría,4,Programación,2024-10-24,Presente,M,Carlos López
+62,1056,Medicina,8,Biología,2024-08-12,Presente,M,Carlos López
+63,1034,Administración,4,Estadística,2024-09-02,Presente,F,Sofía Herrera
+64,1058,Contaduría,1,Estadística,2024-09-30,Presente,M,Juan Pérez
+65,1040,Derecho,3,Marketing,2024-09-25,Presente,F,Ana Torres
+66,1071,Ingeniería de Sistemas,7,Estadística,2024-10-30,Ausente,M,Ana Torres
+67,1020,Derecho,7,Estadística,2024-10-27,Ausente,F,Carlos López
+68,1008,Administración,10,Programación,2024-10-02,Presente,F,Juan Pérez
+69,1099,Medicina,3,Marketing,2024-09-19,Presente,M,Luis Ramírez
+70,1077,Psicología,6,Estadística,2024-08-31,Presente,F,Ana Torres
+71,1014,Derecho,7,Estadística,2024-10-28,Presente,F,Juan Pérez
+72,1001,Contaduría,5,Biología,2024-08-22,Presente,M,Sofía Herrera
+73,1082,Medicina,9,Programación,2024-08-21,Ausente,F,Ana Torres
+74,1006,Administración,5,Estadística,2024-09-21,Presente,M,Juan Pérez
+75,1095,Administración,10,Derecho Civil,2024-09-12,Presente,F,Luis Ramírez
+76,1044,Medicina,10,Biología,2024-09-03,Presente,M,Ana Torres
+77,1044,Contaduría,5,Biología,2024-08-18,Presente,M,Sofía Herrera
+78,1013,Contaduría,9,Contabilidad,2024-08-07,Presente,F,María Gómez
+79,1084,Medicina,3,Derecho Civil,2024-09-28,Ausente,F,Luis Ramírez
+80,1067,Administración,4,Matemáticas,2024-10-12,Presente,M,Sofía Herrera
+81,1019,Medicina,10,Marketing,2024-09-19,Ausente,F,Carlos López
+82,1037,Ingeniería de Sistemas,3,Estadística,2024-10-12,Presente,M,Sofía Herrera
+83,1081,Medicina,3,Matemáticas,2024-09-13,Presente,M,Ana Torres
+84,1077,Psicología,4,Derecho Civil,2024-10-05,Presente,M,Juan Pérez
+85,1014,Ingeniería de Sistemas,4,Estadística,2024-09-23,Presente,M,Luis Ramírez
+86,1063,Psicología,6,Marketing,2024-09-07,Ausente,M,María Gómez
+87,1022,Derecho,10,Biología,2024-10-16,Presente,M,Ana Torres
+88,1078,Ingeniería de Sistemas,7,Matemáticas,2024-10-09,Presente,M,Ana Torres
+89,1047,Administración,1,Contabilidad,2024-09-09,Presente,F,Juan Pérez
+90,1011,Derecho,4,Programación,2024-09-11,Presente,F,Juan Pérez
+91,1032,Ingeniería de Sistemas,2,Marketing,2024-08-01,Presente,F,Carlos López
+92,1012,Derecho,4,Derecho Civil,2024-09-24,Ausente,M,Luis Ramírez
+93,1074,Administración,9,Biología,2024-09-16,Ausente,F,María Gómez
+94,1001,Medicina,9,Biología,2024-09-01,Presente,F,María Gómez
+95,1004,Medicina,4,Biología,2024-10-13,Presente,M,Ana Torres
+96,1089,Medicina,10,Derecho Civil,2024-08-05,Presente,M,Luis Ramírez
+97,1022,Derecho,5,Derecho Civil,2024-08-15,Presente,F,Sofía Herrera
+98,1006,Psicología,5,Matemáticas,2024-09-08,Presente,M,Ana Torres
+99,1090,Contaduría,8,Programación,2024-09-06,Presente,M,Juan Pérez
+100,1058,Medicina,7,Biología,2024-10-12,Presente,F,Ana Torres
+101,1065,Derecho,7,Contabilidad,2024-09-02,Ausente,F,Sofía Herrera
+102,1045,Derecho,9,Contabilidad,2024-08-10,Presente,M,Ana Torres
+103,1001,Medicina,8,Programación,2024-10-03,Ausente,M,Sofía Herrera
+104,1062,Ingeniería de Sistemas,3,Matemáticas,2024-09-03,Presente,F,Luis Ramírez
+105,1005,Psicología,2,Contabilidad,2024-08-12,Presente,F,María Gómez
+106,1074,Ingeniería de Sistemas,3,Derecho Civil,2024-09-29,Presente,F,Ana Torres
+107,1071,Administración,6,Marketing,2024-09-29,Presente,M,Carlos López
+108,1093,Contaduría,4,Derecho Civil,2024-08-20,Presente,F,María Gómez
+109,1088,Derecho,10,Derecho Civil,2024-10-28,Presente,F,Juan Pérez
+110,1059,Psicología,4,Derecho Civil,2024-09-21,Ausente,M,Ana Torres
+111,1048,Administración,2,Programación,2024-08-04,Presente,F,Sofía Herrera
+112,1066,Medicina,5,Programación,2024-08-25,Ausente,M,Juan Pérez
+113,1003,Derecho,1,Programación,2024-08-15,Presente,F,Juan Pérez
+114,1076,Ingeniería de Sistemas,3,Derecho Civil,2024-09-22,Presente,F,Sofía Herrera
+115,1089,Administración,1,Estadística,2024-09-04,Presente,M,Ana Torres
+116,1077,Psicología,9,Matemáticas,2024-09-07,Presente,M,Ana Torres
+117,1019,Ingeniería de Sistemas,7,Programación,2024-08-29,Presente,M,Juan Pérez
+118,1004,Administración,5,Marketing,2024-10-13,Presente,F,Juan Pérez
+119,1030,Psicología,9,Derecho Civil,2024-08-12,Presente,F,Ana Torres
+120,1051,Psicología,9,Estadística,2024-08-27,Presente,M,Luis Ramírez
+121,1049,Ingeniería de Sistemas,10,Contabilidad,2024-10-26,Presente,F,Juan Pérez
+122,1011,Derecho,1,Biología,2024-10-05,Ausente,M,María Gómez
+123,1055,Psicología,5,Contabilidad,2024-09-04,Presente,F,Ana Torres
+124,1026,Contaduría,3,Marketing,2024-08-29,Presente,M,María Gómez
+125,1077,Medicina,1,Matemáticas,2024-10-30,Presente,F,María Gómez
+126,1076,Administración,9,Biología,2024-09-20,Presente,M,Juan Pérez
+127,1096,Psicología,9,Marketing,2024-08-23,Presente,F,Carlos López
+128,1037,Medicina,6,Estadística,2024-09-02,Presente,F,Luis Ramírez
+129,1072,Contaduría,5,Marketing,2024-08-27,Presente,F,Luis Ramírez
+130,1063,Medicina,4,Biología,2024-09-23,Presente,F,Luis Ramírez
+131,1050,Medicina,10,Matemáticas,2024-08-02,Presente,F,Carlos López
+132,1027,Ingeniería de Sistemas,9,Programación,2024-08-20,Presente,M,Sofía Herrera
+133,1066,Medicina,4,Programación,2024-10-12,Presente,M,María Gómez
+134,1068,Medicina,10,Marketing,2024-10-12,Presente,F,Juan Pérez
+135,1057,Derecho,2,Matemáticas,2024-09-13,Presente,M,Ana Torres
+136,1015,Contaduría,3,Contabilidad,2024-09-11,Presente,F,Ana Torres
+137,1027,Derecho,3,Marketing,2024-10-10,Ausente,F,María Gómez
+138,1085,Psicología,4,Biología,2024-10-21,Presente,M,Carlos López
+139,1071,Contaduría,5,Programación,2024-09-25,Presente,F,Luis Ramírez
+140,1058,Ingeniería de Sistemas,5,Estadística,2024-08-24,Ausente,M,Luis Ramírez
+141,1047,Medicina,6,Programación,2024-10-27,Presente,F,Ana Torres
+142,1039,Contaduría,1,Estadística,2024-08-20,Presente,F,Ana Torres
+143,1071,Ingeniería de Sistemas,8,Biología,2024-09-05,Presente,F,Luis Ramírez
+144,1012,Medicina,1,Derecho Civil,2024-10-06,Ausente,M,Juan Pérez
+145,1036,Medicina,7,Marketing,2024-08-18,Presente,F,Carlos López
+146,1020,Administración,2,Biología,2024-10-15,Presente,M,Juan Pérez
+147,1060,Administración,4,Marketing,2024-09-01,Presente,F,María Gómez
+148,1069,Psicología,3,Programación,2024-09-29,Presente,F,Sofía Herrera
+149,1005,Psicología,3,Biología,2024-10-26,Presente,F,María Gómez
+150,1020,Contaduría,8,Matemáticas,2024-09-16,Ausente,M,Ana Torres
+151,1072,Medicina,1,Estadística,2024-10-14,Presente,F,María Gómez
+152,1072,Contaduría,1,Estadística,2024-09-27,Presente,F,Ana Torres
+153,1051,Medicina,2,Derecho Civil,2024-09-29,Ausente,F,María Gómez
+154,1050,Ingeniería de Sistemas,2,Estadística,2024-08-18,Presente,F,Carlos López
+155,1038,Contaduría,5,Marketing,2024-08-01,Presente,M,Juan Pérez
+156,1071,Psicología,2,Programación,2024-10-18,Presente,F,Carlos López
+157,1066,Ingeniería de Sistemas,1,Marketing,2024-10-26,Presente,M,Carlos López
+158,1073,Medicina,7,Contabilidad,2024-08-14,Ausente,F,Luis Ramírez
+159,1079,Medicina,1,Programación,2024-09-05,Presente,M,Juan Pérez
+160,1081,Contaduría,2,Estadística,2024-09-16,Presente,M,Carlos López
+161,1048,Contaduría,1,Programación,2024-10-04,Presente,M,María Gómez
+162,1021,Ingeniería de Sistemas,5,Derecho Civil,2024-09-25,Ausente,M,Carlos López
+163,1015,Psicología,6,Matemáticas,2024-10-22,Presente,M,Carlos López
+164,1013,Contaduría,7,Estadística,2024-08-17,Presente,F,Carlos López
+165,1041,Medicina,8,Biología,2024-09-28,Presente,M,Juan Pérez
+166,1002,Derecho,9,Matemáticas,2024-09-19,Presente,F,Sofía Herrera
+167,1067,Derecho,2,Contabilidad,2024-08-18,Presente,F,Juan Pérez
+168,1088,Medicina,7,Estadística,2024-09-21,Presente,M,María Gómez
+169,1036,Administración,10,Biología,2024-08-16,Presente,F,Juan Pérez
+170,1058,Contaduría,7,Estadística,2024-08-07,Presente,F,Carlos López
+171,1077,Ingeniería de Sistemas,2,Estadística,2024-09-04,Presente,F,Carlos López
+172,1025,Administración,6,Marketing,2024-09-22,Presente,F,Luis Ramírez
+173,1034,Psicología,8,Estadística,2024-08-05,Presente,M,Juan Pérez
+174,1097,Contaduría,7,Estadística,2024-08-14,Presente,M,Juan Pérez
+175,1086,Derecho,7,Contabilidad,2024-09-30,Presente,M,Carlos López
+176,1035,Derecho,5,Programación,2024-08-03,Presente,F,María Gómez
+177,1076,Medicina,8,Marketing,2024-09-02,Presente,M,Carlos López
+178,1013,Administración,3,Matemáticas,2024-08-09,Ausente,F,Ana Torres
+179,1052,Ingeniería de Sistemas,6,Derecho Civil,2024-09-14,Presente,F,Ana Torres
+180,1038,Ingeniería de Sistemas,8,Matemáticas,2024-08-05,Presente,M,Juan Pérez
+181,1098,Administración,8,Marketing,2024-08-20,Presente,F,Ana Torres
+182,1057,Medicina,1,Biología,2024-08-02,Presente,M,Juan Pérez
+183,1090,Psicología,6,Matemáticas,2024-08-17,Ausente,M,Luis Ramírez
+184,1073,Medicina,6,Derecho Civil,2024-10-24,Presente,F,María Gómez
+185,1021,Ingeniería de Sistemas,9,Programación,2024-10-01,Ausente,F,María Gómez
+186,1028,Administración,5,Biología,2024-10-22,Presente,M,Sofía Herrera
+187,1034,Medicina,5,Programación,2024-10-22,Ausente,F,Sofía Herrera
+188,1011,Administración,6,Estadística,2024-10-02,Presente,F,Luis Ramírez
+189,1006,Medicina,8,Derecho Civil,2024-10-22,Presente,F,Ana Torres
+190,1066,Ingeniería de Sistemas,8,Biología,2024-10-29,Presente,M,María Gómez
+191,1021,Psicología,7,Estadística,2024-08-23,Ausente,F,Carlos López
+192,1017,Administración,3,Matemáticas,2024-10-30,Presente,M,María Gómez
+193,1079,Ingeniería de Sistemas,9,Contabilidad,2024-08-09,Presente,M,Carlos López
+194,1059,Administración,8,Biología,2024-09-10,Presente,M,Carlos López
+195,1089,Derecho,8,Matemáticas,2024-08-25,Ausente,F,Ana Torres
+196,1056,Contaduría,4,Matemáticas,2024-09-16,Presente,M,Juan Pérez
+197,1066,Medicina,5,Programación,2024-09-12,Presente,M,María Gómez
+198,1032,Psicología,1,Marketing,2024-10-07,Presente,M,María Gómez
+199,1089,Derecho,2,Marketing,2024-09-11,Presente,M,Sofía Herrera
+200,1000,Contaduría,2,Programación,2024-09-27,Presente,M,Sofía Herrera
+201,1067,Ingeniería de Sistemas,7,Estadística,2024-08-20,Presente,M,Luis Ramírez
+202,1099,Contaduría,7,Derecho Civil,2024-10-15,Presente,M,Sofía Herrera
+203,1061,Contaduría,8,Derecho Civil,2024-08-09,Presente,M,Ana Torres
+204,1064,Ingeniería de Sistemas,9,Derecho Civil,2024-09-09,Presente,M,Ana Torres
+205,1085,Contaduría,4,Contabilidad,2024-08-17,Presente,M,Sofía Herrera
+206,1053,Derecho,6,Contabilidad,2024-10-19,Ausente,M,Luis Ramírez
+207,1063,Administración,7,Programación,2024-10-02,Presente,M,María Gómez
+208,1008,Ingeniería de Sistemas,2,Contabilidad,2024-10-20,Presente,M,María Gómez
+209,1039,Contaduría,6,Programación,2024-09-10,Presente,F,Ana Torres
+210,1018,Psicología,4,Contabilidad,2024-08-11,Presente,F,María Gómez
+211,1054,Derecho,3,Programación,2024-09-06,Ausente,F,María Gómez
+212,1088,Contaduría,6,Biología,2024-10-11,Presente,M,Carlos López
+213,1005,Administración,5,Derecho Civil,2024-08-30,Ausente,M,Ana Torres
+214,1052,Ingeniería de Sistemas,6,Programación,2024-09-16,Presente,F,Sofía Herrera
+215,1081,Ingeniería de Sistemas,2,Programación,2024-08-11,Presente,F,María Gómez
+216,1007,Medicina,8,Derecho Civil,2024-08-17,Presente,M,Juan Pérez
+217,1083,Administración,8,Biología,2024-10-01,Ausente,M,Ana Torres
+218,1012,Medicina,4,Contabilidad,2024-09-03,Presente,M,Luis Ramírez
+219,1076,Derecho,2,Derecho Civil,2024-08-15,Presente,M,Luis Ramírez
+220,1092,Ingeniería de Sistemas,7,Biología,2024-10-02,Presente,F,Carlos López
+221,1091,Ingeniería de Sistemas,2,Estadística,2024-10-17,Presente,F,Luis Ramírez
+222,1078,Derecho,6,Estadística,2024-08-19,Presente,M,Sofía Herrera
+223,1052,Ingeniería de Sistemas,4,Programación,2024-09-05,Presente,F,Ana Torres
+224,1017,Administración,8,Marketing,2024-08-18,Presente,F,Juan Pérez
+225,1095,Contaduría,1,Matemáticas,2024-10-17,Presente,M,Sofía Herrera
+226,1026,Administración,3,Marketing,2024-09-27,Presente,F,Ana Torres
+227,1079,Ingeniería de Sistemas,3,Programación,2024-09-08,Presente,F,Juan Pérez
+228,1013,Ingeniería de Sistemas,6,Programación,2024-10-29,Presente,M,Sofía Herrera
+229,1005,Derecho,3,Biología,2024-08-19,Presente,F,María Gómez
+230,1044,Contaduría,2,Matemáticas,2024-10-21,Presente,F,Ana Torres
+231,1068,Ingeniería de Sistemas,5,Estadística,2024-10-18,Ausente,F,Juan Pérez
+232,1050,Medicina,9,Estadística,2024-10-30,Ausente,M,Ana Torres
+233,1067,Psicología,1,Programación,2024-09-11,Presente,M,María Gómez
+234,1049,Derecho,9,Estadística,2024-08-02,Ausente,F,Carlos López
+235,1007,Ingeniería de Sistemas,2,Matemáticas,2024-09-04,Presente,M,Juan Pérez
+236,1084,Ingeniería de Sistemas,6,Biología,2024-08-05,Presente,M,Juan Pérez
+237,1027,Contaduría,8,Programación,2024-09-14,Presente,M,Sofía Herrera
+238,1091,Ingeniería de Sistemas,9,Estadística,2024-10-02,Ausente,M,María Gómez
+239,1001,Contaduría,10,Marketing,2024-10-29,Presente,F,Juan Pérez
+240,1073,Contaduría,8,Derecho Civil,2024-09-13,Ausente,M,María Gómez
+241,1006,Psicología,2,Marketing,2024-09-10,Presente,F,Luis Ramírez
+242,1029,Derecho,7,Derecho Civil,2024-08-24,Presente,F,María Gómez
+243,1058,Psicología,4,Matemáticas,2024-08-21,Presente,F,Juan Pérez
+244,1049,Medicina,9,Derecho Civil,2024-09-17,Ausente,M,Ana Torres
+245,1028,Administración,2,Matemáticas,2024-09-12,Ausente,M,Carlos López
+246,1063,Medicina,10,Contabilidad,2024-09-25,Presente,F,Luis Ramírez
+247,1008,Medicina,9,Programación,2024-09-07,Presente,M,Juan Pérez
+248,1078,Administración,5,Matemáticas,2024-10-05,Presente,F,Sofía Herrera
+249,1057,Contaduría,9,Biología,2024-08-13,Ausente,F,Sofía Herrera
+250,1041,Contaduría,3,Derecho Civil,2024-08-03,Presente,M,Sofía Herrera
+251,1015,Derecho,8,Derecho Civil,2024-09-25,Presente,F,Juan Pérez
+252,1000,Derecho,2,Contabilidad,2024-10-11,Presente,F,María Gómez
+253,1012,Contaduría,4,Programación,2024-10-13,Ausente,F,Luis Ramírez
+254,1019,Derecho,5,Biología,2024-09-27,Presente,M,Juan Pérez
+255,1093,Derecho,10,Matemáticas,2024-10-02,Presente,F,Sofía Herrera
+256,1012,Ingeniería de Sistemas,2,Programación,2024-09-29,Ausente,F,Carlos López
+257,1014,Derecho,6,Marketing,2024-08-31,Presente,F,Juan Pérez
+258,1070,Derecho,8,Estadística,2024-08-30,Presente,F,Carlos López
+259,1076,Contaduría,10,Derecho Civil,2024-08-11,Presente,M,Ana Torres
+260,1047,Ingeniería de Sistemas,7,Derecho Civil,2024-08-10,Presente,F,Luis Ramírez
+261,1020,Contaduría,7,Matemáticas,2024-08-29,Presente,M,María Gómez
+262,1048,Derecho,9,Estadística,2024-09-07,Presente,M,Ana Torres
+263,1052,Psicología,8,Derecho Civil,2024-09-18,Presente,F,Ana Torres
+264,1023,Derecho,8,Contabilidad,2024-08-09,Presente,F,Carlos López
+265,1098,Contaduría,4,Matemáticas,2024-10-24,Presente,M,Ana Torres
+266,1009,Derecho,8,Marketing,2024-10-25,Presente,M,Carlos López
+267,1088,Administración,5,Contabilidad,2024-08-28,Presente,M,Juan Pérez
+268,1048,Psicología,3,Estadística,2024-08-29,Presente,M,Luis Ramírez
+269,1024,Derecho,9,Contabilidad,2024-10-22,Presente,M,Ana Torres
+270,1092,Medicina,1,Programación,2024-09-20,Presente,F,Ana Torres
+271,1055,Administración,7,Biología,2024-09-03,Presente,M,Luis Ramírez
+272,1013,Ingeniería de Sistemas,1,Programación,2024-09-23,Presente,F,Sofía Herrera
+273,1042,Ingeniería de Sistemas,9,Marketing,2024-10-27,Ausente,M,Luis Ramírez
+274,1026,Ingeniería de Sistemas,3,Estadística,2024-10-13,Ausente,F,Sofía Herrera
+275,1028,Contaduría,5,Biología,2024-10-22,Presente,M,Sofía Herrera
+276,1000,Derecho,9,Marketing,2024-10-04,Presente,M,Carlos López
+277,1003,Administración,7,Contabilidad,2024-10-27,Presente,F,María Gómez
+278,1077,Contaduría,10,Biología,2024-10-20,Presente,M,Carlos López
+279,1064,Medicina,10,Contabilidad,2024-09-05,Presente,M,Ana Torres
+280,1072,Derecho,7,Matemáticas,2024-09-10,Ausente,F,Juan Pérez
+281,1042,Ingeniería de Sistemas,2,Contabilidad,2024-10-01,Ausente,F,Luis Ramírez
+282,1052,Administración,9,Derecho Civil,2024-09-09,Presente,M,María Gómez
+283,1031,Derecho,5,Contabilidad,2024-10-11,Presente,F,Sofía Herrera
+284,1032,Administración,7,Derecho Civil,2024-08-19,Presente,M,Carlos López
+285,1064,Contaduría,7,Matemáticas,2024-09-25,Presente,M,Juan Pérez
+286,1030,Ingeniería de Sistemas,3,Biología,2024-10-23,Presente,F,Ana Torres
+287,1089,Contaduría,5,Marketing,2024-10-28,Presente,M,Sofía Herrera
+288,1034,Medicina,9,Estadística,2024-10-14,Presente,M,Ana Torres
+289,1084,Derecho,10,Programación,2024-08-21,Presente,M,Carlos López
+290,1071,Derecho,10,Marketing,2024-08-09,Presente,F,Luis Ramírez
+291,1025,Medicina,1,Programación,2024-10-04,Presente,F,Carlos López
+292,1031,Ingeniería de Sistemas,5,Marketing,2024-09-25,Ausente,F,Carlos López
+293,1030,Derecho,1,Derecho Civil,2024-09-20,Presente,M,Sofía Herrera
+294,1032,Contaduría,3,Programación,2024-08-12,Presente,F,Sofía Herrera
+295,1064,Medicina,7,Biología,2024-10-23,Ausente,M,Juan Pérez
+296,1032,Ingeniería de Sistemas,9,Matemáticas,2024-08-31,Presente,F,Luis Ramírez
+297,1075,Psicología,7,Matemáticas,2024-09-09,Ausente,F,Ana Torres
+298,1069,Derecho,8,Estadística,2024-10-20,Presente,F,Sofía Herrera
+299,1062,Medicina,1,Marketing,2024-08-18,Presente,F,Luis Ramírez
+300,1005,Contaduría,1,Estadística,2024-09-14,Presente,F,Luis Ramírez
+301,1091,Administración,10,Estadística,2024-08-28,Presente,M,Sofía Herrera
+302,1000,Contaduría,10,Estadística,2024-10-08,Ausente,M,María Gómez
+303,1060,Contaduría,7,Biología,2024-08-10,Presente,M,Luis Ramírez
+304,1015,Derecho,8,Matemáticas,2024-08-21,Ausente,M,Sofía Herrera
+305,1043,Derecho,8,Marketing,2024-08-10,Ausente,M,Carlos López
+306,1015,Administración,7,Marketing,2024-09-02,Presente,F,Sofía Herrera
+307,1020,Administración,8,Derecho Civil,2024-08-05,Ausente,F,María Gómez
+308,1001,Contaduría,2,Estadística,2024-08-20,Presente,M,Luis Ramírez
+309,1013,Administración,6,Biología,2024-09-05,Presente,M,María Gómez
+310,1076,Psicología,3,Matemáticas,2024-08-08,Presente,M,Luis Ramírez
+311,1048,Medicina,10,Contabilidad,2024-08-20,Presente,M,Juan Pérez
+312,1090,Psicología,7,Biología,2024-08-28,Presente,M,Carlos López
+313,1060,Ingeniería de Sistemas,3,Biología,2024-08-29,Ausente,F,Sofía Herrera
+314,1056,Ingeniería de Sistemas,4,Matemáticas,2024-10-19,Presente,M,Carlos López
+315,1068,Psicología,8,Marketing,2024-08-25,Presente,F,Luis Ramírez
+316,1100,Administración,8,Programación,2024-08-25,Presente,F,Juan Pérez
+317,1048,Contaduría,9,Matemáticas,2024-10-09,Presente,F,María Gómez
+318,1031,Contaduría,3,Marketing,2024-08-29,Presente,M,Luis Ramírez
+319,1097,Medicina,6,Derecho Civil,2024-09-21,Ausente,F,Luis Ramírez
+320,1059,Psicología,1,Programación,2024-09-25,Presente,F,Carlos López
+321,1065,Administración,4,Contabilidad,2024-10-18,Presente,M,Carlos López
+322,1063,Medicina,1,Estadística,2024-09-27,Presente,M,María Gómez
+323,1097,Administración,7,Matemáticas,2024-08-20,Presente,M,María Gómez
+324,1005,Administración,6,Biología,2024-08-21,Ausente,F,Juan Pérez
+325,1064,Medicina,7,Derecho Civil,2024-10-03,Presente,M,Carlos López
+326,1078,Medicina,4,Derecho Civil,2024-08-13,Presente,M,Sofía Herrera
+327,1023,Ingeniería de Sistemas,2,Derecho Civil,2024-10-25,Presente,M,Sofía Herrera
+328,1080,Medicina,5,Estadística,2024-10-24,Presente,M,Sofía Herrera
+329,1043,Derecho,2,Programación,2024-10-25,Presente,F,Ana Torres
+330,1084,Derecho,2,Marketing,2024-09-18,Ausente,F,Carlos López
+331,1088,Medicina,3,Derecho Civil,2024-08-28,Presente,F,Sofía Herrera
+332,1097,Derecho,5,Programación,2024-10-24,Presente,M,María Gómez
+333,1016,Medicina,8,Biología,2024-09-30,Presente,M,María Gómez
+334,1018,Medicina,3,Matemáticas,2024-10-03,Presente,F,María Gómez
+335,1090,Psicología,4,Derecho Civil,2024-10-08,Ausente,M,Ana Torres
+336,1039,Medicina,8,Matemáticas,2024-08-06,Presente,M,Juan Pérez
+337,1078,Medicina,7,Programación,2024-09-11,Presente,M,Luis Ramírez
+338,1035,Contaduría,7,Estadística,2024-09-10,Presente,M,Luis Ramírez
+339,1053,Psicología,3,Contabilidad,2024-09-13,Presente,F,Carlos López
+340,1053,Administración,9,Contabilidad,2024-10-16,Presente,M,María Gómez
+341,1088,Medicina,8,Biología,2024-09-07,Presente,M,Juan Pérez
+342,1055,Contaduría,10,Biología,2024-10-04,Presente,F,Carlos López
+343,1039,Medicina,2,Biología,2024-08-08,Presente,M,Juan Pérez
+344,1029,Ingeniería de Sistemas,7,Marketing,2024-08-27,Presente,M,Ana Torres
+345,1008,Psicología,3,Estadística,2024-10-12,Presente,F,María Gómez
+346,1051,Administración,3,Matemáticas,2024-10-07,Presente,F,María Gómez
+347,1017,Ingeniería de Sistemas,10,Derecho Civil,2024-09-14,Presente,M,María Gómez
+348,1092,Contaduría,7,Contabilidad,2024-08-25,Presente,M,María Gómez
+349,1088,Medicina,2,Contabilidad,2024-10-25,Presente,F,María Gómez
+350,1024,Contaduría,10,Matemáticas,2024-10-23,Presente,F,Ana Torres
+351,1022,Medicina,7,Derecho Civil,2024-09-17,Presente,M,Luis Ramírez
+352,1072,Contaduría,5,Programación,2024-10-23,Presente,F,María Gómez
+353,1023,Psicología,7,Estadística,2024-09-20,Presente,M,Sofía Herrera
+354,1056,Administración,10,Programación,2024-09-07,Presente,F,Sofía Herrera
+355,1095,Derecho,4,Estadística,2024-09-12,Ausente,M,Ana Torres
+356,1034,Medicina,5,Marketing,2024-09-27,Presente,F,María Gómez
+357,1014,Medicina,1,Derecho Civil,2024-09-01,Presente,M,Ana Torres
+358,1036,Ingeniería de Sistemas,4,Estadística,2024-08-11,Presente,F,María Gómez
+359,1039,Medicina,4,Estadística,2024-08-12,Ausente,M,Carlos López
+360,1031,Ingeniería de Sistemas,7,Contabilidad,2024-08-28,Ausente,M,María Gómez
+361,1085,Administración,9,Marketing,2024-10-25,Ausente,F,Sofía Herrera
+362,1099,Ingeniería de Sistemas,2,Derecho Civil,2024-08-18,Presente,M,Ana Torres
+363,1038,Medicina,10,Matemáticas,2024-09-27,Ausente,M,Luis Ramírez
+364,1080,Derecho,3,Contabilidad,2024-09-11,Presente,M,María Gómez
+365,1098,Administración,6,Estadística,2024-08-18,Presente,M,Sofía Herrera
+366,1018,Contaduría,8,Contabilidad,2024-08-06,Presente,M,Carlos López
+367,1090,Derecho,5,Biología,2024-10-03,Presente,M,Ana Torres
+368,1050,Contaduría,10,Contabilidad,2024-10-04,Presente,F,Ana Torres
+369,1099,Medicina,4,Matemáticas,2024-09-10,Presente,F,María Gómez
+370,1070,Derecho,8,Estadística,2024-10-28,Presente,M,Ana Torres
+371,1017,Medicina,9,Matemáticas,2024-10-20,Presente,F,Juan Pérez
+372,1062,Psicología,9,Matemáticas,2024-09-05,Presente,M,Sofía Herrera
+373,1052,Derecho,4,Contabilidad,2024-08-07,Presente,F,Carlos López
+374,1014,Medicina,8,Contabilidad,2024-08-02,Presente,M,Sofía Herrera
+375,1013,Contaduría,6,Derecho Civil,2024-08-21,Presente,M,Ana Torres
+376,1049,Psicología,7,Derecho Civil,2024-10-25,Presente,F,María Gómez
+377,1009,Derecho,10,Estadística,2024-10-21,Presente,M,Ana Torres
+378,1001,Derecho,3,Estadística,2024-09-25,Presente,F,Ana Torres
+379,1087,Ingeniería de Sistemas,1,Contabilidad,2024-10-03,Presente,M,Ana Torres
+380,1030,Contaduría,4,Contabilidad,2024-08-28,Presente,M,Sofía Herrera
+381,1080,Psicología,1,Derecho Civil,2024-09-12,Presente,F,María Gómez
+382,1071,Medicina,2,Contabilidad,2024-08-12,Presente,F,María Gómez
+383,1027,Psicología,3,Estadística,2024-10-28,Presente,F,Juan Pérez
+384,1065,Administración,5,Contabilidad,2024-10-06,Presente,F,Juan Pérez
+385,1011,Ingeniería de Sistemas,7,Derecho Civil,2024-10-02,Ausente,F,Ana Torres
+386,1058,Contaduría,9,Programación,2024-08-17,Ausente,M,Ana Torres
+387,1053,Contaduría,2,Programación,2024-08-20,Presente,M,Sofía Herrera
+388,1087,Administración,4,Marketing,2024-08-31,Presente,F,Sofía Herrera
+389,1085,Medicina,1,Marketing,2024-09-23,Presente,M,Carlos López
+390,1034,Psicología,9,Estadística,2024-08-07,Presente,M,María Gómez
+391,1057,Contaduría,10,Programación,2024-09-05,Presente,F,Ana Torres
+392,1077,Psicología,7,Matemáticas,2024-09-27,Presente,M,Juan Pérez
+393,1078,Contaduría,4,Estadística,2024-09-05,Presente,F,Sofía Herrera
+394,1022,Contaduría,9,Marketing,2024-09-16,Presente,F,Ana Torres
+395,1063,Ingeniería de Sistemas,3,Biología,2024-08-29,Presente,M,Ana Torres
+396,1033,Derecho,3,Estadística,2024-09-17,Presente,F,Ana Torres
+397,1019,Ingeniería de Sistemas,8,Marketing,2024-10-12,Presente,M,Carlos López
+398,1036,Contaduría,3,Estadística,2024-10-03,Presente,F,Sofía Herrera
+399,1066,Psicología,8,Derecho Civil,2024-08-03,Presente,M,Luis Ramírez
+400,1090,Derecho,1,Programación,2024-09-03,Presente,M,Carlos López
+401,1002,Psicología,5,Biología,2024-09-16,Presente,M,María Gómez
+402,1021,Medicina,5,Marketing,2024-08-17,Presente,F,Sofía Herrera
+403,1059,Contaduría,8,Matemáticas,2024-08-03,Presente,F,María Gómez
+404,1094,Ingeniería de Sistemas,8,Estadística,2024-09-30,Presente,M,Sofía Herrera
+405,1085,Derecho,4,Estadística,2024-08-09,Presente,F,Ana Torres
+406,1043,Derecho,4,Estadística,2024-10-09,Presente,M,Sofía Herrera
+407,1004,Derecho,5,Biología,2024-10-18,Presente,M,Ana Torres
+408,1076,Ingeniería de Sistemas,6,Derecho Civil,2024-08-28,Presente,F,Sofía Herrera
+409,1025,Contaduría,5,Estadística,2024-09-16,Ausente,F,María Gómez
+410,1004,Ingeniería de Sistemas,10,Estadística,2024-08-22,Presente,F,Juan Pérez
+411,1042,Medicina,6,Biología,2024-09-14,Presente,F,Luis Ramírez
+412,1064,Contaduría,9,Programación,2024-09-28,Presente,F,María Gómez
+413,1065,Medicina,8,Contabilidad,2024-10-12,Ausente,M,Sofía Herrera
+414,1023,Administración,6,Matemáticas,2024-09-12,Presente,F,María Gómez
+415,1097,Ingeniería de Sistemas,4,Derecho Civil,2024-08-23,Ausente,M,Sofía Herrera
+416,1074,Psicología,3,Matemáticas,2024-09-15,Presente,F,Carlos López
+417,1083,Medicina,5,Matemáticas,2024-08-22,Presente,F,María Gómez
+418,1032,Derecho,2,Derecho Civil,2024-10-10,Ausente,M,Sofía Herrera
+419,1094,Contaduría,2,Programación,2024-09-02,Presente,M,Ana Torres
+420,1075,Derecho,7,Programación,2024-09-26,Ausente,M,Juan Pérez
+421,1047,Administración,8,Derecho Civil,2024-08-11,Presente,M,María Gómez
+422,1086,Psicología,7,Programación,2024-10-21,Ausente,F,Luis Ramírez
+423,1060,Derecho,3,Programación,2024-10-05,Ausente,M,Juan Pérez
+424,1035,Contaduría,2,Derecho Civil,2024-08-31,Presente,F,Sofía Herrera
+425,1081,Psicología,5,Biología,2024-08-18,Presente,F,Luis Ramírez
+426,1100,Medicina,4,Matemáticas,2024-09-27,Presente,F,Sofía Herrera
+427,1026,Psicología,4,Estadística,2024-09-03,Presente,F,Ana Torres
+428,1003,Derecho,8,Biología,2024-08-28,Presente,M,Juan Pérez
+429,1091,Psicología,9,Biología,2024-08-16,Presente,F,Juan Pérez
+430,1035,Administración,4,Biología,2024-08-26,Presente,M,María Gómez
+431,1061,Derecho,5,Matemáticas,2024-10-29,Presente,F,Luis Ramírez
+432,1001,Derecho,2,Derecho Civil,2024-10-09,Presente,F,Juan Pérez
+433,1073,Derecho,6,Biología,2024-08-09,Ausente,M,Ana Torres
+434,1040,Ingeniería de Sistemas,6,Derecho Civil,2024-10-05,Presente,F,María Gómez
+435,1091,Administración,7,Matemáticas,2024-08-05,Presente,M,María Gómez
+436,1002,Administración,2,Estadística,2024-08-11,Presente,F,María Gómez
+437,1089,Derecho,5,Matemáticas,2024-09-11,Ausente,M,Sofía Herrera
+438,1060,Administración,8,Biología,2024-09-13,Presente,M,Juan Pérez
+439,1013,Contaduría,9,Marketing,2024-09-01,Presente,M,Juan Pérez
+440,1045,Psicología,3,Programación,2024-08-01,Presente,F,Carlos López
+441,1054,Contaduría,1,Matemáticas,2024-10-20,Ausente,M,Sofía Herrera
+442,1017,Derecho,3,Derecho Civil,2024-09-17,Presente,M,Ana Torres
+443,1014,Administración,6,Estadística,2024-09-23,Presente,F,Sofía Herrera
+444,1090,Psicología,2,Estadística,2024-09-11,Presente,F,Ana Torres
+445,1026,Medicina,8,Derecho Civil,2024-09-11,Ausente,F,Luis Ramírez
+446,1044,Administración,9,Programación,2024-08-22,Presente,F,Sofía Herrera
+447,1056,Psicología,10,Contabilidad,2024-09-28,Presente,M,Carlos López
+448,1000,Medicina,7,Estadística,2024-09-27,Presente,F,Juan Pérez
+449,1042,Contaduría,6,Programación,2024-10-30,Presente,M,Ana Torres
+450,1025,Contaduría,2,Derecho Civil,2024-09-16,Ausente,M,Ana Torres
+451,1073,Ingeniería de Sistemas,8,Programación,2024-10-28,Presente,F,Sofía Herrera
+452,1053,Ingeniería de Sistemas,10,Biología,2024-09-02,Presente,M,María Gómez
+453,1026,Psicología,7,Derecho Civil,2024-10-12,Presente,M,Carlos López
+454,1000,Psicología,3,Marketing,2024-10-04,Ausente,F,Ana Torres
+455,1097,Administración,6,Biología,2024-09-29,Presente,M,Sofía Herrera
+456,1021,Administración,5,Contabilidad,2024-08-12,Ausente,M,Juan Pérez
+457,1019,Psicología,7,Contabilidad,2024-09-17,Ausente,F,Carlos López
+458,1055,Psicología,8,Biología,2024-08-25,Ausente,M,Juan Pérez
+459,1096,Ingeniería de Sistemas,4,Marketing,2024-09-13,Presente,F,Ana Torres
+460,1039,Medicina,6,Marketing,2024-10-15,Presente,F,María Gómez
+461,1058,Administración,10,Estadística,2024-08-05,Presente,F,Luis Ramírez
+462,1035,Psicología,6,Marketing,2024-09-03,Presente,M,María Gómez
+463,1030,Ingeniería de Sistemas,9,Contabilidad,2024-08-05,Presente,F,María Gómez
+464,1019,Derecho,10,Derecho Civil,2024-10-03,Presente,M,Luis Ramírez
+465,1006,Derecho,5,Estadística,2024-09-25,Presente,F,María Gómez
+466,1058,Administración,6,Marketing,2024-08-11,Presente,M,María Gómez
+467,1066,Administración,9,Marketing,2024-08-25,Presente,F,Sofía Herrera
+468,1079,Administración,3,Estadística,2024-09-12,Presente,M,Carlos López
+469,1005,Administración,10,Matemáticas,2024-08-14,Presente,M,Juan Pérez
+470,1098,Contaduría,5,Derecho Civil,2024-09-23,Presente,F,Ana Torres
+471,1004,Contaduría,9,Estadística,2024-08-07,Ausente,F,Luis Ramírez
+472,1091,Administración,3,Programación,2024-10-10,Presente,F,María Gómez
+473,1049,Ingeniería de Sistemas,4,Biología,2024-08-17,Presente,F,Luis Ramírez
+474,1063,Medicina,2,Matemáticas,2024-09-24,Presente,F,Luis Ramírez
+475,1017,Psicología,1,Matemáticas,2024-10-25,Presente,F,Sofía Herrera
+476,1060,Psicología,7,Biología,2024-10-07,Presente,M,Juan Pérez
+477,1034,Contaduría,8,Marketing,2024-08-26,Ausente,F,Ana Torres
+478,1043,Derecho,4,Marketing,2024-10-22,Presente,F,Luis Ramírez
+479,1097,Medicina,5,Derecho Civil,2024-08-07,Presente,M,Juan Pérez
+480,1069,Derecho,8,Derecho Civil,2024-08-24,Presente,M,María Gómez
+481,1017,Administración,6,Programación,2024-08-03,Presente,M,María Gómez
+482,1045,Ingeniería de Sistemas,5,Marketing,2024-10-24,Presente,M,Luis Ramírez
+483,1085,Ingeniería de Sistemas,5,Programación,2024-08-31,Presente,F,Carlos López
+484,1048,Derecho,7,Programación,2024-10-04,Presente,F,Carlos López
+485,1094,Derecho,6,Marketing,2024-09-26,Ausente,M,Juan Pérez
+486,1012,Derecho,4,Matemáticas,2024-09-29,Ausente,M,María Gómez
+487,1095,Medicina,7,Marketing,2024-10-20,Presente,M,María Gómez
+488,1087,Psicología,9,Estadística,2024-08-16,Presente,F,María Gómez
+489,1025,Derecho,2,Derecho Civil,2024-10-03,Ausente,F,Luis Ramírez
+490,1100,Contaduría,1,Derecho Civil,2024-10-22,Ausente,F,Luis Ramírez
+491,1013,Derecho,7,Derecho Civil,2024-09-10,Ausente,M,Juan Pérez
+492,1066,Ingeniería de Sistemas,10,Biología,2024-09-23,Presente,M,Carlos López
+493,1081,Derecho,1,Estadística,2024-10-24,Ausente,M,Sofía Herrera
+494,1031,Derecho,1,Biología,2024-08-09,Presente,F,Juan Pérez
+495,1070,Administración,4,Programación,2024-09-30,Presente,M,Ana Torres
+496,1041,Medicina,6,Marketing,2024-09-12,Presente,F,Juan Pérez
+497,1060,Medicina,3,Biología,2024-10-24,Presente,F,Juan Pérez
+498,1086,Medicina,10,Programación,2024-10-18,Ausente,F,Carlos López
+499,1095,Derecho,8,Marketing,2024-08-13,Presente,M,Sofía Herrera
+500,1043,Administración,10,Contabilidad,2024-10-28,Ausente,M,Juan Pérez
+501,1001,Medicina,10,Derecho Civil,2024-09-27,Presente,F,Carlos López
+502,1062,Derecho,6,Derecho Civil,2024-08-30,Ausente,F,Luis Ramírez
+503,1012,Administración,8,Biología,2024-08-05,Presente,F,Juan Pérez
+504,1042,Ingeniería de Sistemas,2,Contabilidad,2024-08-30,Presente,F,Luis Ramírez
+505,1100,Administración,5,Marketing,2024-10-24,Ausente,F,Luis Ramírez
+506,1000,Psicología,2,Derecho Civil,2024-10-24,Presente,M,Juan Pérez
+507,1041,Ingeniería de Sistemas,6,Contabilidad,2024-08-09,Ausente,M,Carlos López
+508,1032,Ingeniería de Sistemas,8,Matemáticas,2024-08-15,Presente,M,Ana Torres
+509,1017,Ingeniería de Sistemas,2,Derecho Civil,2024-10-07,Presente,M,Ana Torres
+510,1083,Contaduría,2,Programación,2024-08-16,Presente,F,María Gómez
+511,1089,Administración,8,Programación,2024-08-01,Presente,M,María Gómez
+512,1058,Contaduría,3,Biología,2024-09-25,Presente,F,Carlos López
+513,1048,Medicina,8,Marketing,2024-08-27,Presente,M,María Gómez
+514,1018,Contaduría,6,Marketing,2024-08-24,Ausente,M,Carlos López
+515,1035,Medicina,2,Contabilidad,2024-08-22,Presente,F,Luis Ramírez
+516,1096,Derecho,5,Marketing,2024-10-23,Presente,F,Carlos López
+517,1029,Ingeniería de Sistemas,3,Marketing,2024-09-12,Presente,F,María Gómez
+518,1075,Contaduría,3,Derecho Civil,2024-09-27,Presente,M,Juan Pérez
+519,1055,Administración,6,Contabilidad,2024-08-10,Presente,F,Sofía Herrera
+520,1019,Contaduría,10,Programación,2024-08-10,Presente,M,Carlos López
+521,1040,Administración,4,Programación,2024-09-13,Ausente,F,Carlos López
+522,1022,Ingeniería de Sistemas,7,Estadística,2024-08-29,Presente,M,Carlos López
+523,1016,Administración,3,Derecho Civil,2024-10-08,Presente,M,Luis Ramírez
+524,1052,Administración,3,Matemáticas,2024-10-13,Presente,F,Sofía Herrera
+525,1087,Ingeniería de Sistemas,9,Biología,2024-08-17,Ausente,M,Luis Ramírez
+526,1097,Contaduría,4,Marketing,2024-08-07,Presente,M,Juan Pérez
+527,1003,Psicología,10,Contabilidad,2024-10-22,Ausente,M,María Gómez
+528,1097,Medicina,1,Marketing,2024-09-18,Presente,F,Juan Pérez
+529,1049,Contaduría,6,Derecho Civil,2024-08-03,Presente,M,María Gómez
+530,1051,Administración,6,Estadística,2024-09-15,Ausente,M,Sofía Herrera
+531,1068,Ingeniería de Sistemas,10,Contabilidad,2024-09-22,Presente,M,Sofía Herrera
+532,1029,Psicología,3,Biología,2024-10-24,Presente,F,Juan Pérez
+533,1078,Administración,3,Matemáticas,2024-08-17,Presente,F,Juan Pérez
+534,1057,Ingeniería de Sistemas,5,Biología,2024-08-02,Presente,F,María Gómez
+535,1057,Administración,5,Biología,2024-09-07,Presente,M,Luis Ramírez
+536,1016,Contaduría,10,Marketing,2024-08-23,Presente,F,Carlos López
+537,1047,Ingeniería de Sistemas,10,Contabilidad,2024-10-06,Presente,F,Ana Torres
+538,1058,Derecho,1,Marketing,2024-08-25,Ausente,F,Carlos López
+539,1033,Psicología,4,Matemáticas,2024-08-03,Presente,F,Carlos López
+540,1043,Ingeniería de Sistemas,7,Programación,2024-09-09,Presente,F,Luis Ramírez
+541,1060,Psicología,8,Contabilidad,2024-09-03,Presente,M,Ana Torres
+542,1071,Administración,4,Contabilidad,2024-08-13,Presente,F,María Gómez
+543,1007,Ingeniería de Sistemas,5,Matemáticas,2024-08-28,Presente,M,Ana Torres
+544,1055,Psicología,3,Matemáticas,2024-08-28,Ausente,M,Carlos López
+545,1002,Medicina,9,Programación,2024-09-01,Presente,F,Ana Torres
+546,1086,Derecho,5,Estadística,2024-09-26,Presente,F,Sofía Herrera
+547,1036,Ingeniería de Sistemas,7,Matemáticas,2024-08-27,Presente,F,Sofía Herrera
+548,1020,Administración,10,Derecho Civil,2024-10-19,Presente,F,Juan Pérez
+549,1040,Contaduría,10,Programación,2024-10-18,Presente,M,Ana Torres
+550,1016,Derecho,8,Estadística,2024-10-16,Presente,F,Luis Ramírez
+551,1015,Ingeniería de Sistemas,2,Programación,2024-09-11,Presente,F,Carlos López
+552,1074,Administración,10,Programación,2024-08-05,Ausente,F,Ana Torres
+553,1094,Contaduría,6,Matemáticas,2024-09-20,Ausente,M,Carlos López
+554,1016,Derecho,2,Estadística,2024-09-28,Presente,F,Luis Ramírez
+555,1088,Derecho,2,Marketing,2024-10-17,Ausente,F,Ana Torres
+556,1098,Medicina,3,Contabilidad,2024-09-30,Ausente,F,Ana Torres
+557,1049,Psicología,3,Derecho Civil,2024-09-05,Ausente,F,Carlos López
+558,1004,Contaduría,1,Programación,2024-10-14,Presente,F,Juan Pérez
+559,1030,Administración,1,Biología,2024-09-18,Presente,M,Juan Pérez
+560,1012,Contaduría,6,Marketing,2024-10-18,Presente,M,María Gómez
+561,1090,Ingeniería de Sistemas,1,Biología,2024-10-15,Ausente,M,María Gómez
+562,1020,Contaduría,2,Marketing,2024-08-10,Presente,M,Juan Pérez
+563,1086,Derecho,4,Biología,2024-08-06,Presente,M,Ana Torres
+564,1034,Ingeniería de Sistemas,2,Programación,2024-08-24,Presente,F,Carlos López
+565,1096,Administración,9,Biología,2024-09-15,Ausente,F,Carlos López
+566,1098,Psicología,8,Marketing,2024-10-12,Presente,M,María Gómez
+567,1028,Psicología,8,Matemáticas,2024-10-19,Presente,M,Ana Torres
+568,1021,Psicología,7,Programación,2024-09-24,Presente,M,Sofía Herrera
+569,1042,Medicina,10,Derecho Civil,2024-10-01,Presente,F,Luis Ramírez
+570,1050,Derecho,6,Contabilidad,2024-09-13,Presente,F,Luis Ramírez
+571,1070,Derecho,4,Estadística,2024-09-06,Presente,F,Sofía Herrera
+572,1067,Administración,1,Contabilidad,2024-09-17,Ausente,F,María Gómez
+573,1018,Psicología,1,Estadística,2024-08-06,Presente,M,Sofía Herrera
+574,1100,Ingeniería de Sistemas,4,Matemáticas,2024-08-01,Presente,M,Ana Torres
+575,1016,Ingeniería de Sistemas,2,Contabilidad,2024-08-29,Presente,M,Juan Pérez
+576,1032,Derecho,9,Biología,2024-08-10,Presente,F,María Gómez
+577,1089,Administración,1,Programación,2024-08-24,Ausente,M,María Gómez
+578,1015,Derecho,2,Contabilidad,2024-08-25,Presente,F,María Gómez
+579,1068,Derecho,9,Derecho Civil,2024-09-18,Ausente,F,María Gómez
+580,1022,Psicología,7,Estadística,2024-10-13,Ausente,F,Sofía Herrera
+581,1037,Derecho,1,Matemáticas,2024-08-28,Ausente,M,Juan Pérez
+582,1060,Psicología,9,Contabilidad,2024-08-30,Ausente,F,Luis Ramírez
+583,1025,Contaduría,7,Derecho Civil,2024-09-23,Presente,F,María Gómez
+584,1071,Medicina,10,Contabilidad,2024-09-20,Presente,F,Luis Ramírez
+585,1071,Medicina,2,Estadística,2024-08-06,Presente,M,Ana Torres
+586,1022,Derecho,1,Estadística,2024-08-04,Ausente,F,Juan Pérez
+587,1090,Ingeniería de Sistemas,4,Derecho Civil,2024-08-12,Presente,M,Ana Torres
+588,1009,Contaduría,2,Estadística,2024-08-12,Presente,M,Ana Torres
+589,1034,Ingeniería de Sistemas,4,Matemáticas,2024-10-11,Presente,M,Sofía Herrera
+590,1003,Contaduría,5,Programación,2024-09-23,Presente,F,Carlos López
+591,1099,Contaduría,9,Contabilidad,2024-09-30,Presente,M,Luis Ramírez
+592,1077,Psicología,7,Programación,2024-09-18,Presente,F,Carlos López
+593,1099,Derecho,9,Derecho Civil,2024-09-30,Presente,F,María Gómez
+594,1013,Psicología,4,Programación,2024-08-14,Presente,M,María Gómez
+595,1056,Derecho,9,Programación,2024-08-01,Presente,M,María Gómez
+596,1039,Administración,10,Biología,2024-10-29,Presente,M,Luis Ramírez
+597,1020,Contaduría,9,Estadística,2024-09-19,Presente,F,Ana Torres
+598,1046,Medicina,7,Estadística,2024-09-13,Presente,F,Juan Pérez
+599,1099,Administración,3,Derecho Civil,2024-09-13,Presente,M,Carlos López
+600,1019,Derecho,5,Derecho Civil,2024-09-09,Presente,F,Carlos López
+601,1041,Ingeniería de Sistemas,7,Marketing,2024-09-18,Presente,F,Juan Pérez
+602,1068,Administración,8,Estadística,2024-09-14,Presente,M,Sofía Herrera
+603,1090,Derecho,8,Contabilidad,2024-10-27,Presente,M,Luis Ramírez
+604,1025,Administración,5,Estadística,2024-08-31,Ausente,F,Juan Pérez
+605,1012,Administración,4,Marketing,2024-09-08,Presente,M,Carlos López
+606,1063,Derecho,2,Marketing,2024-10-19,Presente,M,Ana Torres
+607,1014,Medicina,9,Programación,2024-08-08,Presente,M,Luis Ramírez
+608,1071,Medicina,8,Contabilidad,2024-10-28,Presente,M,María Gómez
+609,1022,Psicología,1,Contabilidad,2024-08-02,Presente,M,Sofía Herrera
+610,1034,Medicina,4,Marketing,2024-09-02,Presente,M,Juan Pérez
+611,1093,Ingeniería de Sistemas,7,Estadística,2024-10-26,Presente,M,Luis Ramírez
+612,1097,Ingeniería de Sistemas,7,Derecho Civil,2024-08-14,Presente,M,Luis Ramírez
+613,1030,Ingeniería de Sistemas,3,Programación,2024-10-04,Presente,F,Ana Torres
+614,1009,Medicina,5,Derecho Civil,2024-08-03,Presente,F,María Gómez
+615,1076,Ingeniería de Sistemas,4,Biología,2024-08-25,Presente,M,Luis Ramírez
+616,1033,Administración,4,Matemáticas,2024-08-30,Presente,M,Ana Torres
+617,1083,Derecho,8,Biología,2024-08-13,Presente,M,Sofía Herrera
+618,1094,Medicina,8,Estadística,2024-10-25,Presente,F,Sofía Herrera
+619,1076,Medicina,7,Estadística,2024-10-05,Ausente,F,Juan Pérez
+620,1037,Derecho,8,Contabilidad,2024-08-30,Presente,M,Sofía Herrera
+621,1016,Administración,10,Biología,2024-09-21,Presente,M,Luis Ramírez
+622,1074,Derecho,8,Derecho Civil,2024-10-26,Presente,M,Juan Pérez
+623,1033,Psicología,4,Biología,2024-08-21,Presente,F,Juan Pérez
+624,1010,Ingeniería de Sistemas,2,Marketing,2024-10-22,Presente,F,María Gómez
+625,1063,Derecho,10,Biología,2024-08-31,Presente,F,Sofía Herrera
+626,1009,Derecho,4,Contabilidad,2024-08-30,Presente,F,Luis Ramírez
+627,1012,Ingeniería de Sistemas,1,Biología,2024-10-25,Presente,F,Sofía Herrera
+628,1094,Medicina,4,Matemáticas,2024-10-10,Ausente,F,Sofía Herrera
+629,1055,Administración,3,Contabilidad,2024-10-07,Presente,M,Sofía Herrera
+630,1095,Medicina,1,Biología,2024-10-29,Presente,M,Carlos López
+631,1093,Medicina,3,Estadística,2024-10-16,Presente,M,Sofía Herrera
+632,1078,Ingeniería de Sistemas,8,Estadística,2024-09-14,Presente,F,Luis Ramírez
+633,1010,Contaduría,4,Programación,2024-10-14,Ausente,F,Carlos López
+634,1035,Contaduría,5,Marketing,2024-09-16,Presente,M,Luis Ramírez
+635,1089,Contaduría,3,Derecho Civil,2024-09-01,Presente,M,Ana Torres
+636,1064,Derecho,4,Contabilidad,2024-08-04,Presente,M,Ana Torres
+637,1071,Administración,7,Estadística,2024-09-19,Presente,F,Carlos López
+638,1096,Ingeniería de Sistemas,9,Contabilidad,2024-10-15,Presente,F,Carlos López
+639,1036,Derecho,6,Marketing,2024-09-17,Presente,M,Juan Pérez
+640,1062,Ingeniería de Sistemas,5,Biología,2024-09-15,Presente,F,Ana Torres
+641,1059,Administración,10,Derecho Civil,2024-10-26,Ausente,M,Ana Torres
+642,1069,Psicología,2,Derecho Civil,2024-08-26,Ausente,F,Luis Ramírez
+643,1092,Administración,2,Derecho Civil,2024-10-24,Presente,M,Juan Pérez
+644,1056,Derecho,4,Matemáticas,2024-08-30,Ausente,M,Juan Pérez
+645,1029,Derecho,10,Biología,2024-09-30,Ausente,M,Carlos López
+646,1031,Psicología,6,Programación,2024-09-17,Ausente,M,María Gómez
+647,1038,Medicina,5,Programación,2024-09-23,Presente,M,Carlos López
+648,1096,Contaduría,7,Marketing,2024-09-03,Presente,F,Ana Torres
+649,1068,Ingeniería de Sistemas,2,Marketing,2024-09-18,Presente,M,Luis Ramírez
+650,1077,Derecho,7,Biología,2024-10-09,Presente,M,María Gómez
+651,1076,Psicología,6,Marketing,2024-08-08,Ausente,F,Carlos López
+652,1066,Administración,6,Matemáticas,2024-09-03,Presente,M,Carlos López
+653,1058,Psicología,8,Marketing,2024-09-03,Presente,M,Luis Ramírez
+654,1055,Contaduría,8,Marketing,2024-10-08,Presente,M,Luis Ramírez
+655,1055,Contaduría,9,Estadística,2024-10-23,Ausente,F,Carlos López
+656,1028,Medicina,4,Derecho Civil,2024-08-18,Ausente,M,Sofía Herrera
+657,1053,Contaduría,6,Programación,2024-09-03,Presente,F,María Gómez
+658,1024,Medicina,1,Programación,2024-08-30,Presente,F,Juan Pérez
+659,1030,Administración,1,Matemáticas,2024-10-08,Ausente,F,Luis Ramírez
+660,1033,Contaduría,3,Estadística,2024-10-04,Presente,F,María Gómez
+661,1010,Ingeniería de Sistemas,8,Marketing,2024-10-08,Presente,F,Ana Torres
+662,1022,Administración,3,Estadística,2024-08-05,Presente,F,Sofía Herrera
+663,1034,Psicología,3,Marketing,2024-08-07,Presente,M,Carlos López
+664,1073,Derecho,10,Estadística,2024-08-13,Presente,M,Carlos López
+665,1051,Administración,4,Derecho Civil,2024-09-21,Presente,F,Luis Ramírez
+666,1006,Derecho,2,Estadística,2024-10-04,Presente,M,María Gómez
+667,1093,Medicina,8,Programación,2024-08-11,Presente,F,Ana Torres
+668,1019,Administración,3,Programación,2024-08-29,Presente,F,María Gómez
+669,1076,Contaduría,2,Programación,2024-10-09,Presente,F,Ana Torres
+670,1066,Contaduría,2,Programación,2024-10-03,Presente,F,Juan Pérez
+671,1069,Medicina,8,Contabilidad,2024-08-18,Presente,M,Juan Pérez
+672,1094,Administración,9,Matemáticas,2024-10-02,Presente,M,María Gómez
+673,1077,Psicología,9,Biología,2024-08-23,Presente,F,María Gómez
+674,1049,Ingeniería de Sistemas,7,Marketing,2024-08-11,Presente,M,Ana Torres
+675,1040,Contaduría,9,Marketing,2024-09-13,Presente,F,Carlos López
+676,1061,Medicina,9,Matemáticas,2024-09-03,Presente,M,Juan Pérez
+677,1076,Ingeniería de Sistemas,10,Derecho Civil,2024-08-03,Presente,M,María Gómez
+678,1055,Ingeniería de Sistemas,9,Programación,2024-08-08,Presente,M,Juan Pérez
+679,1042,Derecho,7,Contabilidad,2024-09-06,Presente,M,Carlos López
+680,1006,Psicología,8,Estadística,2024-09-27,Presente,M,Ana Torres
+681,1063,Ingeniería de Sistemas,10,Programación,2024-10-16,Presente,F,Juan Pérez
+682,1066,Medicina,2,Marketing,2024-10-28,Presente,F,Luis Ramírez
+683,1012,Contaduría,4,Biología,2024-10-11,Ausente,M,Luis Ramírez
+684,1083,Medicina,10,Contabilidad,2024-08-21,Presente,M,Carlos López
+685,1085,Medicina,5,Marketing,2024-09-12,Presente,M,Sofía Herrera
+686,1018,Psicología,1,Derecho Civil,2024-09-03,Presente,F,Carlos López
+687,1028,Medicina,8,Contabilidad,2024-10-01,Presente,F,Ana Torres
+688,1046,Psicología,7,Contabilidad,2024-10-01,Presente,M,Luis Ramírez
+689,1002,Medicina,4,Matemáticas,2024-10-10,Presente,M,Juan Pérez
+690,1033,Psicología,8,Estadística,2024-10-14,Presente,M,Carlos López
+691,1008,Medicina,8,Contabilidad,2024-08-15,Presente,F,Luis Ramírez
+692,1056,Ingeniería de Sistemas,7,Contabilidad,2024-08-03,Presente,M,Carlos López
+693,1022,Medicina,3,Programación,2024-10-18,Presente,M,Luis Ramírez
+694,1033,Psicología,4,Marketing,2024-08-31,Ausente,F,Juan Pérez
+695,1023,Contaduría,6,Programación,2024-09-24,Presente,M,Carlos López
+696,1011,Medicina,1,Matemáticas,2024-09-20,Presente,F,Juan Pérez
+697,1047,Ingeniería de Sistemas,8,Marketing,2024-10-15,Ausente,M,Ana Torres
+698,1072,Psicología,9,Biología,2024-08-16,Presente,M,Juan Pérez
+699,1063,Administración,2,Contabilidad,2024-10-25,Presente,F,Carlos López
+700,1026,Ingeniería de Sistemas,6,Biología,2024-10-13,Presente,M,Sofía Herrera
+701,1018,Psicología,8,Contabilidad,2024-10-12,Presente,M,Juan Pérez
+702,1004,Administración,1,Contabilidad,2024-10-08,Presente,F,Ana Torres
+703,1078,Medicina,2,Derecho Civil,2024-10-14,Presente,F,Sofía Herrera
+704,1087,Administración,7,Derecho Civil,2024-09-14,Presente,M,María Gómez
+705,1046,Derecho,5,Biología,2024-09-08,Presente,M,Carlos López
+706,1014,Administración,10,Contabilidad,2024-09-05,Presente,M,Sofía Herrera
+707,1065,Contaduría,8,Contabilidad,2024-08-13,Ausente,F,Carlos López
+708,1052,Contaduría,3,Derecho Civil,2024-09-13,Ausente,M,Ana Torres
+709,1086,Psicología,6,Biología,2024-10-26,Presente,F,Carlos López
+710,1052,Ingeniería de Sistemas,6,Biología,2024-08-16,Presente,M,Juan Pérez
+711,1054,Ingeniería de Sistemas,7,Contabilidad,2024-10-23,Ausente,F,Carlos López
+712,1016,Psicología,1,Biología,2024-09-02,Presente,M,Sofía Herrera
+713,1091,Ingeniería de Sistemas,8,Estadística,2024-10-01,Presente,F,María Gómez
+714,1060,Medicina,6,Derecho Civil,2024-10-05,Presente,F,María Gómez
+715,1031,Derecho,7,Matemáticas,2024-09-05,Presente,M,Sofía Herrera
+716,1008,Derecho,6,Derecho Civil,2024-10-01,Presente,M,María Gómez
+717,1075,Psicología,5,Matemáticas,2024-08-29,Presente,F,Luis Ramírez
+718,1024,Psicología,5,Marketing,2024-09-13,Presente,M,Carlos López
+719,1020,Administración,9,Marketing,2024-10-27,Presente,M,Sofía Herrera
+720,1090,Medicina,2,Matemáticas,2024-08-06,Presente,M,Ana Torres
+721,1001,Derecho,5,Estadística,2024-09-14,Presente,M,Luis Ramírez
+722,1065,Ingeniería de Sistemas,7,Derecho Civil,2024-08-02,Presente,M,Juan Pérez
+723,1087,Contaduría,6,Derecho Civil,2024-09-05,Presente,M,Carlos López
+724,1012,Psicología,9,Contabilidad,2024-09-28,Presente,F,Carlos López
+725,1074,Administración,2,Derecho Civil,2024-09-15,Presente,M,Juan Pérez
+726,1035,Administración,2,Marketing,2024-09-02,Presente,M,María Gómez
+727,1058,Medicina,4,Biología,2024-09-14,Presente,M,Ana Torres
+728,1043,Ingeniería de Sistemas,10,Biología,2024-08-29,Presente,M,Juan Pérez
+729,1059,Administración,4,Estadística,2024-08-06,Presente,F,Carlos López
+730,1029,Derecho,2,Derecho Civil,2024-08-30,Presente,M,Sofía Herrera
+731,1080,Psicología,3,Matemáticas,2024-10-02,Ausente,F,Carlos López
+732,1044,Administración,4,Derecho Civil,2024-08-08,Presente,M,María Gómez
+733,1010,Ingeniería de Sistemas,1,Matemáticas,2024-10-29,Ausente,M,Ana Torres
+734,1100,Psicología,4,Contabilidad,2024-08-04,Ausente,M,Juan Pérez
+735,1067,Medicina,6,Marketing,2024-09-10,Presente,F,Sofía Herrera
+736,1048,Derecho,2,Programación,2024-08-29,Presente,F,Carlos López
+737,1038,Medicina,10,Contabilidad,2024-08-03,Presente,F,Sofía Herrera
+738,1035,Derecho,6,Programación,2024-10-23,Presente,F,Luis Ramírez
+739,1061,Administración,9,Programación,2024-08-23,Presente,M,María Gómez
+740,1002,Ingeniería de Sistemas,1,Derecho Civil,2024-08-13,Ausente,F,Luis Ramírez
+741,1000,Administración,9,Biología,2024-09-12,Presente,M,Ana Torres
+742,1059,Psicología,3,Estadística,2024-09-26,Presente,F,María Gómez
+743,1087,Ingeniería de Sistemas,8,Contabilidad,2024-09-27,Presente,F,Carlos López
+744,1069,Ingeniería de Sistemas,6,Matemáticas,2024-09-09,Ausente,M,Sofía Herrera
+745,1026,Ingeniería de Sistemas,4,Derecho Civil,2024-08-20,Presente,M,Ana Torres
+746,1019,Medicina,3,Estadística,2024-08-25,Presente,M,Carlos López
+747,1077,Derecho,6,Biología,2024-08-11,Presente,M,Luis Ramírez
+748,1078,Contaduría,6,Programación,2024-10-02,Ausente,F,María Gómez
+749,1020,Ingeniería de Sistemas,5,Programación,2024-10-15,Presente,F,Carlos López
+750,1026,Medicina,3,Programación,2024-10-28,Presente,F,Juan Pérez
+751,1012,Ingeniería de Sistemas,5,Biología,2024-08-27,Presente,M,Sofía Herrera
+752,1084,Derecho,10,Programación,2024-08-10,Presente,M,Juan Pérez
+753,1065,Ingeniería de Sistemas,1,Matemáticas,2024-10-28,Presente,M,Ana Torres
+754,1015,Administración,1,Contabilidad,2024-08-13,Presente,M,Juan Pérez
+755,1052,Medicina,6,Biología,2024-09-12,Presente,M,María Gómez
+756,1020,Derecho,7,Matemáticas,2024-08-09,Presente,M,Sofía Herrera
+757,1022,Derecho,10,Contabilidad,2024-08-17,Ausente,M,Ana Torres
+758,1081,Medicina,8,Marketing,2024-09-16,Ausente,F,Luis Ramírez
+759,1074,Psicología,4,Programación,2024-08-12,Ausente,F,Carlos López
+760,1100,Medicina,2,Contabilidad,2024-09-27,Ausente,F,Luis Ramírez
+761,1062,Administración,5,Derecho Civil,2024-08-29,Presente,M,Sofía Herrera
+762,1076,Contaduría,3,Marketing,2024-09-27,Ausente,M,Juan Pérez
+763,1000,Contaduría,10,Matemáticas,2024-09-09,Ausente,F,Carlos López
+764,1011,Derecho,9,Derecho Civil,2024-09-23,Presente,F,Carlos López
+765,1035,Ingeniería de Sistemas,3,Biología,2024-08-14,Ausente,M,Sofía Herrera
+766,1071,Psicología,4,Marketing,2024-09-19,Ausente,F,Carlos López
+767,1079,Psicología,7,Matemáticas,2024-08-09,Presente,F,Ana Torres
+768,1052,Psicología,9,Derecho Civil,2024-08-06,Presente,F,Juan Pérez
+769,1078,Medicina,10,Programación,2024-09-18,Presente,M,Ana Torres
+770,1077,Medicina,4,Matemáticas,2024-08-18,Presente,F,María Gómez
+771,1090,Ingeniería de Sistemas,4,Matemáticas,2024-10-17,Ausente,M,Sofía Herrera
+772,1005,Contaduría,1,Contabilidad,2024-10-06,Ausente,F,Juan Pérez
+773,1074,Ingeniería de Sistemas,7,Derecho Civil,2024-09-24,Presente,M,Ana Torres
+774,1066,Contaduría,9,Estadística,2024-08-29,Presente,F,María Gómez
+775,1042,Administración,1,Contabilidad,2024-08-25,Ausente,M,Luis Ramírez
+776,1012,Psicología,9,Matemáticas,2024-09-23,Presente,F,Juan Pérez
+777,1083,Administración,4,Marketing,2024-09-21,Presente,M,Sofía Herrera
+778,1004,Medicina,3,Matemáticas,2024-08-21,Presente,M,Ana Torres
+779,1063,Psicología,2,Biología,2024-10-22,Presente,F,Ana Torres
+780,1060,Ingeniería de Sistemas,2,Matemáticas,2024-09-28,Presente,M,Ana Torres
+781,1022,Ingeniería de Sistemas,8,Programación,2024-09-29,Presente,F,María Gómez
+782,1008,Contaduría,10,Derecho Civil,2024-09-07,Presente,F,Luis Ramírez
+783,1092,Contaduría,2,Biología,2024-08-03,Presente,M,Ana Torres
+784,1009,Psicología,3,Derecho Civil,2024-10-10,Ausente,F,Carlos López
+785,1098,Contaduría,2,Marketing,2024-08-13,Ausente,M,Sofía Herrera
+786,1057,Psicología,6,Derecho Civil,2024-08-07,Presente,F,Luis Ramírez
+787,1081,Contaduría,10,Estadística,2024-09-29,Presente,F,Ana Torres
+788,1053,Psicología,3,Biología,2024-09-19,Presente,M,Ana Torres
+789,1004,Administración,8,Biología,2024-08-12,Presente,M,Sofía Herrera
+790,1010,Psicología,6,Matemáticas,2024-10-11,Ausente,M,Luis Ramírez
+791,1091,Administración,9,Estadística,2024-10-30,Presente,M,Carlos López
+792,1011,Psicología,10,Contabilidad,2024-09-19,Presente,M,Sofía Herrera
+793,1032,Ingeniería de Sistemas,2,Matemáticas,2024-09-07,Presente,M,Carlos López
+794,1003,Administración,4,Matemáticas,2024-09-04,Presente,F,María Gómez
+795,1018,Contaduría,3,Contabilidad,2024-08-02,Presente,M,María Gómez
+796,1093,Medicina,4,Estadística,2024-09-19,Presente,F,María Gómez
+797,1025,Derecho,5,Derecho Civil,2024-10-13,Presente,F,Carlos López
+798,1088,Contaduría,7,Estadística,2024-09-06,Presente,M,Juan Pérez
+799,1072,Medicina,4,Estadística,2024-08-16,Presente,M,Carlos López
+800,1077,Administración,8,Estadística,2024-09-27,Presente,F,Ana Torres
+801,1081,Contaduría,1,Derecho Civil,2024-09-03,Presente,F,Luis Ramírez
+802,1042,Contaduría,5,Matemáticas,2024-09-27,Presente,M,Carlos López
+803,1035,Contaduría,10,Marketing,2024-08-26,Presente,F,Luis Ramírez
+804,1096,Administración,6,Marketing,2024-09-15,Presente,M,Sofía Herrera
+805,1023,Ingeniería de Sistemas,6,Contabilidad,2024-09-03,Presente,M,María Gómez
+806,1000,Psicología,1,Programación,2024-08-31,Presente,F,Ana Torres
+807,1030,Contaduría,10,Contabilidad,2024-08-21,Presente,F,Ana Torres
+808,1037,Administración,2,Contabilidad,2024-09-02,Presente,F,María Gómez
+809,1078,Psicología,10,Derecho Civil,2024-10-25,Ausente,F,Juan Pérez
+810,1028,Ingeniería de Sistemas,4,Biología,2024-09-03,Presente,M,Carlos López
+811,1093,Medicina,10,Biología,2024-10-06,Presente,F,Luis Ramírez
+812,1010,Ingeniería de Sistemas,5,Estadística,2024-10-03,Ausente,M,Ana Torres
+813,1086,Contaduría,9,Contabilidad,2024-08-08,Presente,F,María Gómez
+814,1068,Medicina,7,Biología,2024-08-04,Presente,F,Carlos López
+815,1080,Ingeniería de Sistemas,10,Matemáticas,2024-09-20,Presente,F,Sofía Herrera
+816,1047,Ingeniería de Sistemas,4,Matemáticas,2024-10-17,Presente,F,María Gómez
+817,1097,Derecho,6,Estadística,2024-09-04,Presente,F,Ana Torres
+818,1006,Contaduría,4,Marketing,2024-10-22,Presente,F,Carlos López
+819,1067,Derecho,1,Estadística,2024-09-11,Presente,F,Luis Ramírez
+820,1060,Contaduría,4,Marketing,2024-09-20,Ausente,F,Sofía Herrera
+821,1012,Derecho,1,Marketing,2024-10-18,Presente,M,Juan Pérez
+822,1089,Contaduría,3,Contabilidad,2024-09-13,Ausente,F,Luis Ramírez
+823,1007,Contaduría,10,Matemáticas,2024-09-10,Presente,M,Ana Torres
+824,1089,Contaduría,5,Marketing,2024-10-21,Presente,M,Carlos López
+825,1019,Psicología,8,Matemáticas,2024-09-22,Presente,M,Carlos López
+826,1088,Derecho,7,Matemáticas,2024-09-20,Presente,F,Luis Ramírez
+827,1061,Derecho,6,Biología,2024-10-28,Presente,F,Carlos López
+828,1046,Ingeniería de Sistemas,3,Contabilidad,2024-08-28,Presente,F,Sofía Herrera
+829,1076,Administración,8,Derecho Civil,2024-09-25,Presente,M,Sofía Herrera
+830,1096,Ingeniería de Sistemas,1,Programación,2024-10-20,Presente,F,Luis Ramírez
+831,1070,Administración,3,Marketing,2024-09-23,Presente,M,Carlos López
+832,1012,Psicología,6,Contabilidad,2024-10-06,Presente,F,Ana Torres
+833,1088,Ingeniería de Sistemas,10,Estadística,2024-10-30,Presente,M,Carlos López
+834,1075,Medicina,2,Derecho Civil,2024-09-01,Presente,M,Ana Torres
+835,1015,Administración,1,Matemáticas,2024-09-17,Presente,F,Ana Torres
+836,1020,Psicología,9,Biología,2024-09-11,Presente,F,Sofía Herrera
+837,1060,Administración,3,Biología,2024-09-24,Presente,M,María Gómez
+838,1046,Ingeniería de Sistemas,3,Biología,2024-10-29,Presente,F,Ana Torres
+839,1038,Derecho,7,Estadística,2024-09-29,Presente,F,Carlos López
+840,1051,Administración,1,Biología,2024-08-12,Presente,M,Carlos López
+841,1065,Administración,8,Marketing,2024-09-28,Presente,F,María Gómez
+842,1032,Ingeniería de Sistemas,5,Biología,2024-10-12,Presente,F,Luis Ramírez
+843,1087,Psicología,1,Programación,2024-09-19,Presente,M,Ana Torres
+844,1098,Medicina,4,Derecho Civil,2024-08-27,Presente,F,Carlos López
+845,1066,Administración,8,Estadística,2024-08-16,Presente,M,Luis Ramírez
+846,1067,Derecho,3,Estadística,2024-08-02,Presente,F,Luis Ramírez
+847,1021,Derecho,1,Programación,2024-09-12,Presente,F,Juan Pérez
+848,1034,Psicología,7,Biología,2024-09-09,Presente,M,Ana Torres
+849,1031,Ingeniería de Sistemas,6,Programación,2024-10-20,Presente,F,Ana Torres
+850,1045,Contaduría,4,Estadística,2024-09-19,Presente,F,Sofía Herrera
+851,1057,Ingeniería de Sistemas,7,Biología,2024-10-17,Ausente,F,Luis Ramírez
+852,1027,Administración,5,Derecho Civil,2024-08-12,Presente,M,Sofía Herrera
+853,1078,Derecho,8,Contabilidad,2024-08-31,Presente,F,Sofía Herrera
+854,1100,Ingeniería de Sistemas,8,Estadística,2024-08-26,Ausente,F,Juan Pérez
+855,1095,Derecho,3,Matemáticas,2024-10-01,Presente,F,Luis Ramírez
+856,1029,Derecho,3,Derecho Civil,2024-09-28,Ausente,F,Sofía Herrera
+857,1061,Ingeniería de Sistemas,4,Derecho Civil,2024-09-04,Presente,M,María Gómez
+858,1063,Psicología,8,Contabilidad,2024-10-05,Ausente,M,María Gómez
+859,1000,Ingeniería de Sistemas,3,Derecho Civil,2024-10-25,Presente,F,Luis Ramírez
+860,1062,Contaduría,9,Biología,2024-08-26,Presente,F,Sofía Herrera
+861,1045,Ingeniería de Sistemas,7,Marketing,2024-09-27,Presente,M,Luis Ramírez
+862,1022,Ingeniería de Sistemas,1,Derecho Civil,2024-10-30,Presente,M,Ana Torres
+863,1018,Psicología,7,Estadística,2024-08-16,Presente,M,Ana Torres
+864,1037,Ingeniería de Sistemas,6,Marketing,2024-10-07,Presente,M,Juan Pérez
+865,1100,Contaduría,4,Biología,2024-09-02,Presente,F,Luis Ramírez
+866,1036,Medicina,2,Biología,2024-10-06,Presente,F,Luis Ramírez
+867,1060,Derecho,9,Derecho Civil,2024-09-12,Presente,F,Carlos López
+868,1012,Derecho,4,Derecho Civil,2024-10-30,Presente,M,Ana Torres
+869,1089,Administración,3,Estadística,2024-08-26,Presente,M,Ana Torres
+870,1051,Medicina,6,Derecho Civil,2024-08-08,Presente,F,Carlos López
+871,1013,Contaduría,5,Biología,2024-10-04,Presente,F,María Gómez
+872,1025,Medicina,8,Biología,2024-10-24,Presente,M,Luis Ramírez
+873,1063,Ingeniería de Sistemas,5,Estadística,2024-09-20,Presente,F,Carlos López
+874,1029,Contaduría,2,Biología,2024-10-14,Presente,F,Juan Pérez
+875,1096,Contaduría,4,Contabilidad,2024-09-21,Ausente,F,Luis Ramírez
+876,1024,Derecho,2,Estadística,2024-08-26,Presente,M,Sofía Herrera
+877,1040,Medicina,3,Biología,2024-09-17,Ausente,M,Ana Torres
+878,1025,Medicina,5,Biología,2024-08-11,Presente,F,Carlos López
+879,1041,Contaduría,9,Programación,2024-09-07,Ausente,F,María Gómez
+880,1049,Psicología,5,Derecho Civil,2024-10-22,Presente,F,Ana Torres
+881,1051,Derecho,9,Biología,2024-10-03,Presente,M,Ana Torres
+882,1040,Medicina,9,Marketing,2024-08-24,Presente,M,Carlos López
+883,1051,Medicina,1,Biología,2024-09-01,Presente,F,Sofía Herrera
+884,1073,Ingeniería de Sistemas,5,Contabilidad,2024-10-19,Ausente,M,María Gómez
+885,1001,Psicología,10,Contabilidad,2024-10-06,Presente,F,María Gómez
+886,1049,Ingeniería de Sistemas,2,Matemáticas,2024-10-18,Ausente,M,María Gómez
+887,1032,Medicina,6,Contabilidad,2024-09-11,Presente,M,María Gómez
+888,1066,Administración,6,Matemáticas,2024-10-17,Presente,F,Carlos López
+889,1081,Medicina,3,Matemáticas,2024-10-12,Presente,F,Sofía Herrera
+890,1049,Contaduría,3,Programación,2024-08-20,Presente,F,Carlos López
+891,1062,Medicina,10,Programación,2024-10-10,Presente,M,Juan Pérez
+892,1080,Medicina,3,Derecho Civil,2024-09-03,Presente,M,María Gómez
+893,1027,Derecho,1,Biología,2024-10-24,Presente,M,Luis Ramírez
+894,1015,Psicología,3,Estadística,2024-10-01,Presente,F,Ana Torres
+895,1027,Contaduría,5,Contabilidad,2024-08-02,Presente,F,Carlos López
+896,1046,Psicología,1,Programación,2024-08-25,Ausente,M,Carlos López
+897,1056,Ingeniería de Sistemas,5,Marketing,2024-09-12,Presente,M,Ana Torres
+898,1002,Contaduría,7,Estadística,2024-08-21,Presente,M,Luis Ramírez
+899,1034,Derecho,4,Contabilidad,2024-08-31,Presente,M,María Gómez
+900,1034,Contaduría,2,Matemáticas,2024-09-13,Ausente,F,Juan Pérez
+901,1052,Derecho,3,Matemáticas,2024-09-12,Presente,F,Luis Ramírez
+902,1094,Contaduría,9,Matemáticas,2024-10-16,Presente,M,Juan Pérez
+903,1064,Ingeniería de Sistemas,10,Biología,2024-10-22,Presente,M,Ana Torres
+904,1096,Derecho,4,Contabilidad,2024-09-03,Presente,F,María Gómez
+905,1093,Ingeniería de Sistemas,9,Estadística,2024-08-14,Ausente,F,Carlos López
+906,1060,Administración,8,Marketing,2024-10-18,Presente,F,María Gómez
+907,1099,Administración,7,Biología,2024-09-16,Presente,F,Luis Ramírez
+908,1015,Administración,2,Programación,2024-09-27,Presente,M,Sofía Herrera
+909,1049,Contaduría,9,Programación,2024-09-01,Ausente,M,María Gómez
+910,1041,Medicina,7,Estadística,2024-08-22,Presente,F,Juan Pérez
+911,1099,Contaduría,2,Biología,2024-10-17,Ausente,F,Juan Pérez
+912,1086,Derecho,7,Programación,2024-09-11,Presente,M,Juan Pérez
+913,1069,Medicina,2,Contabilidad,2024-10-05,Presente,F,Carlos López
+914,1100,Ingeniería de Sistemas,2,Matemáticas,2024-10-21,Ausente,M,Sofía Herrera
+915,1081,Ingeniería de Sistemas,8,Biología,2024-09-25,Presente,M,Ana Torres
+916,1083,Psicología,5,Matemáticas,2024-08-16,Presente,F,María Gómez
+917,1049,Ingeniería de Sistemas,2,Biología,2024-10-26,Presente,F,Sofía Herrera
+918,1027,Medicina,10,Marketing,2024-10-27,Presente,M,María Gómez
+919,1023,Contaduría,9,Marketing,2024-10-14,Presente,F,María Gómez
+920,1029,Medicina,10,Matemáticas,2024-09-13,Ausente,M,Ana Torres
+921,1063,Administración,3,Matemáticas,2024-09-11,Presente,F,Luis Ramírez
+922,1040,Derecho,1,Programación,2024-10-29,Presente,F,María Gómez
+923,1029,Administración,4,Derecho Civil,2024-08-29,Presente,F,María Gómez
+924,1029,Ingeniería de Sistemas,4,Derecho Civil,2024-08-03,Ausente,M,María Gómez
+925,1084,Derecho,9,Biología,2024-10-10,Presente,M,Carlos López
+926,1082,Derecho,3,Estadística,2024-08-31,Presente,F,Luis Ramírez
+927,1005,Administración,1,Programación,2024-10-27,Presente,F,Ana Torres
+928,1023,Derecho,6,Matemáticas,2024-08-16,Presente,M,Carlos López
+929,1020,Ingeniería de Sistemas,4,Derecho Civil,2024-09-28,Ausente,M,Ana Torres
+930,1042,Derecho,6,Programación,2024-10-12,Presente,M,Ana Torres
+931,1011,Derecho,8,Derecho Civil,2024-09-14,Ausente,F,Carlos López
+932,1001,Ingeniería de Sistemas,3,Matemáticas,2024-10-13,Presente,M,Juan Pérez
+933,1064,Ingeniería de Sistemas,3,Derecho Civil,2024-09-02,Presente,M,Juan Pérez
+934,1074,Derecho,1,Estadística,2024-09-15,Presente,F,Juan Pérez
+935,1024,Administración,5,Derecho Civil,2024-08-08,Presente,M,Sofía Herrera
+936,1014,Contaduría,6,Estadística,2024-10-19,Presente,M,Luis Ramírez
+937,1003,Ingeniería de Sistemas,5,Programación,2024-08-04,Presente,M,Ana Torres
+938,1063,Ingeniería de Sistemas,10,Programación,2024-08-31,Presente,F,Sofía Herrera
+939,1041,Contaduría,7,Marketing,2024-10-30,Presente,M,Sofía Herrera
+940,1019,Medicina,5,Matemáticas,2024-08-24,Presente,F,Ana Torres
+941,1048,Contaduría,1,Contabilidad,2024-09-29,Ausente,F,Luis Ramírez
+942,1051,Ingeniería de Sistemas,3,Contabilidad,2024-09-01,Presente,F,Luis Ramírez
+943,1004,Contaduría,1,Estadística,2024-09-13,Presente,F,Ana Torres
+944,1020,Administración,1,Derecho Civil,2024-09-07,Ausente,F,Luis Ramírez
+945,1049,Psicología,2,Marketing,2024-08-16,Presente,M,Ana Torres
+946,1055,Administración,5,Matemáticas,2024-10-12,Presente,F,Sofía Herrera
+947,1090,Derecho,5,Derecho Civil,2024-10-14,Presente,F,María Gómez
+948,1011,Medicina,8,Contabilidad,2024-09-28,Presente,M,Carlos López
+949,1037,Administración,1,Matemáticas,2024-10-26,Presente,F,María Gómez
+950,1036,Medicina,6,Estadística,2024-08-11,Presente,M,Carlos López
+951,1005,Contaduría,5,Biología,2024-10-02,Ausente,F,Carlos López
+952,1049,Psicología,7,Biología,2024-10-12,Presente,M,Luis Ramírez
+953,1100,Ingeniería de Sistemas,3,Estadística,2024-09-28,Presente,M,Juan Pérez
+954,1002,Ingeniería de Sistemas,7,Programación,2024-10-06,Presente,M,María Gómez
+955,1055,Medicina,5,Biología,2024-10-12,Presente,M,Luis Ramírez
+956,1097,Ingeniería de Sistemas,7,Matemáticas,2024-10-30,Ausente,F,Ana Torres
+957,1010,Contaduría,10,Matemáticas,2024-08-20,Presente,F,María Gómez
+958,1013,Contaduría,2,Contabilidad,2024-09-08,Presente,M,María Gómez
+959,1035,Ingeniería de Sistemas,4,Estadística,2024-08-03,Presente,F,Ana Torres
+960,1056,Derecho,8,Matemáticas,2024-09-22,Ausente,F,Luis Ramírez
+961,1024,Ingeniería de Sistemas,8,Programación,2024-10-04,Ausente,M,Juan Pérez
+962,1029,Administración,6,Biología,2024-09-19,Presente,F,María Gómez
+963,1042,Medicina,3,Derecho Civil,2024-10-03,Presente,F,Ana Torres
+964,1070,Derecho,6,Programación,2024-10-03,Presente,M,María Gómez
+965,1034,Medicina,8,Contabilidad,2024-09-18,Presente,F,Juan Pérez
+966,1001,Administración,5,Matemáticas,2024-10-29,Ausente,M,Juan Pérez
+967,1068,Medicina,9,Derecho Civil,2024-09-18,Presente,M,Juan Pérez
+968,1084,Administración,2,Estadística,2024-09-22,Ausente,F,Ana Torres
+969,1058,Medicina,8,Marketing,2024-09-14,Ausente,F,Luis Ramírez
+970,1050,Ingeniería de Sistemas,6,Biología,2024-09-09,Presente,M,Ana Torres
+971,1039,Psicología,2,Programación,2024-08-28,Presente,M,María Gómez
+972,1002,Medicina,3,Marketing,2024-10-24,Presente,M,Luis Ramírez
+973,1038,Medicina,2,Biología,2024-08-29,Presente,F,Ana Torres
+974,1054,Administración,3,Biología,2024-10-07,Presente,F,Luis Ramírez
+975,1023,Derecho,6,Matemáticas,2024-08-04,Ausente,M,Luis Ramírez
+976,1036,Administración,9,Matemáticas,2024-09-14,Presente,M,Carlos López
+977,1059,Medicina,2,Estadística,2024-08-20,Presente,M,Juan Pérez
+978,1023,Medicina,3,Derecho Civil,2024-08-21,Presente,F,Luis Ramírez
+979,1099,Psicología,7,Programación,2024-08-05,Presente,F,Sofía Herrera
+980,1000,Medicina,5,Biología,2024-09-10,Presente,F,Carlos López
+981,1076,Ingeniería de Sistemas,9,Marketing,2024-10-26,Presente,F,María Gómez
+982,1071,Medicina,10,Biología,2024-10-18,Ausente,M,Sofía Herrera
+983,1039,Contaduría,9,Matemáticas,2024-10-25,Ausente,M,Carlos López
+984,1059,Administración,3,Programación,2024-08-22,Presente,F,Luis Ramírez
+985,1008,Ingeniería de Sistemas,8,Estadística,2024-09-26,Presente,M,María Gómez
+986,1003,Derecho,1,Derecho Civil,2024-10-05,Presente,F,Ana Torres
+987,1062,Ingeniería de Sistemas,3,Matemáticas,2024-08-20,Presente,F,Luis Ramírez
+988,1005,Administración,6,Estadística,2024-08-29,Presente,F,Sofía Herrera
+989,1077,Psicología,2,Marketing,2024-09-12,Presente,F,Carlos López
+990,1091,Contaduría,5,Marketing,2024-10-17,Presente,M,Sofía Herrera
+991,1059,Psicología,8,Biología,2024-10-30,Presente,M,Juan Pérez
+992,1027,Contaduría,9,Biología,2024-09-05,Presente,F,Juan Pérez
+993,1035,Contaduría,5,Biología,2024-10-08,Ausente,F,Luis Ramírez
+994,1020,Psicología,10,Derecho Civil,2024-09-23,Presente,F,Juan Pérez
+995,1034,Administración,9,Matemáticas,2024-10-14,Presente,F,Ana Torres
+996,1040,Psicología,6,Biología,2024-10-15,Ausente,M,Ana Torres
+997,1061,Ingeniería de Sistemas,2,Contabilidad,2024-08-07,Presente,F,Luis Ramírez
+998,1056,Medicina,9,Biología,2024-09-13,Presente,M,Juan Pérez
+999,1052,Medicina,8,Contabilidad,2024-08-02,Presente,F,Juan Pérez
+1000,1097,Ingeniería de Sistemas,1,Biología,2024-09-01,Presente,F,Carlos López
